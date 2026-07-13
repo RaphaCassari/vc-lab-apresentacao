@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>VC Lab — o segundo cérebro do Pedro</title>
+<style>
+  :root{
+    --bg:#0d1117; --panel:#161b22; --panel2:#1c2230; --line:#2a3344;
+    --text:#e6edf3; --muted:#8b97a7; --accent:#7c9eff; --accent2:#9d7cff;
+    --green:#3fb950; --amber:#d29922;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--text);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,sans-serif;
+    line-height:1.5;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:1080px;margin:0 auto;padding:48px 28px 80px}
+  .logo{font-weight:700;letter-spacing:.5px;color:var(--accent);font-size:14px}
+  h1{font-size:34px;margin:6px 0 4px;font-weight:700;letter-spacing:-.5px}
+  .sub{color:var(--muted);font-size:17px;margin-bottom:40px;max-width:680px}
+  .sub b{color:var(--text)}
+
+  /* fluxo em 3 passos */
+  .flow{display:grid;grid-template-columns:1fr auto 1fr auto 1fr;gap:0;align-items:stretch;margin:36px 0 8px}
+  .step{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:22px 20px}
+  .step .num{display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;
+    border-radius:8px;background:var(--accent);color:#0d1117;font-weight:700;font-size:14px;margin-bottom:10px}
+  .step h3{margin:0 0 6px;font-size:18px}
+  .step p{margin:0;color:var(--muted);font-size:14px}
+  .arrow{display:flex;align-items:center;justify-content:center;color:var(--accent2);font-size:30px;padding:0 6px}
+  .ico{font-size:30px;line-height:1;margin-bottom:8px;display:block}
+
+  /* o cérebro no centro */
+  .brain{margin:30px 0;background:linear-gradient(135deg,var(--panel2),var(--panel));
+    border:1px solid var(--accent2);border-radius:18px;padding:26px 26px 22px;position:relative;overflow:hidden}
+  .brain::before{content:"";position:absolute;inset:-40% -10% auto auto;width:320px;height:320px;
+    background:radial-gradient(circle,rgba(157,124,255,.20),transparent 70%);pointer-events:none}
+  .brain h2{margin:0 0 4px;font-size:21px}
+  .brain .lead{color:var(--muted);margin:0 0 18px;font-size:14px}
+  .chips{display:flex;flex-wrap:wrap;gap:10px}
+  .chip{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px 14px;font-size:14px;min-width:0}
+  .chip b{display:block;font-size:13px;margin-bottom:2px}
+  .chip span{color:var(--muted);font-size:12.5px}
+
+  /* empresas / agentes */
+  .deals{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:10px}
+  .deal{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px}
+  .deal .tag{font-size:11px;color:var(--green);border:1px solid rgba(63,185,80,.4);border-radius:6px;
+    padding:2px 7px;display:inline-block;margin-bottom:8px}
+  .deal h4{margin:0 0 4px;font-size:16px}
+  .deal p{margin:0;color:var(--muted);font-size:13px}
+
+  .section-label{font-size:12px;letter-spacing:1.5px;color:var(--muted);text-transform:uppercase;
+    margin:42px 0 14px;font-weight:600}
+
+  /* garantia / dono */
+  .own{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:8px}
+  .own .card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+  .own .card .ico{font-size:24px}
+  .own h4{margin:0 0 6px;font-size:16px}
+  .own p{margin:0;color:var(--muted);font-size:14px}
+  .own b{color:var(--text)}
+
+  .foot{margin-top:48px;color:var(--muted);font-size:13px;border-top:1px solid var(--line);padding-top:18px}
+
+  @media(max-width:880px){
+    .flow{grid-template-columns:1fr;gap:14px}
+    .arrow{transform:rotate(90deg);padding:2px 0}
+    .deals,.own{grid-template-columns:1fr}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="logo">◆ VC LAB</div>
+  <h1>Seu segundo cérebro</h1>
+  <p class="sub">Tudo que você sabe sobre cada empresa do portfólio — conversas, números, gente, decisões — fica <b>guardado e organizado</b> em um só lugar. E você fala com ele como fala comigo: por <b>conversa</b>.</p>
+
+  <!-- FLUXO 3 PASSOS -->
+  <div class="flow">
+    <div class="step">
+      <span class="num">1</span>
+      <span class="ico">🎙️</span>
+      <h3>Você alimenta</h3>
+      <p>Manda um áudio, encaminha um e-mail, escreve uma nota. Do jeito que for mais rápido pra você.</p>
+    </div>
+    <div class="arrow">→</div>
+    <div class="step">
+      <span class="num">2</span>
+      <span class="ico">🧠</span>
+      <h3>O cérebro guarda</h3>
+      <p>Aquilo vira memória organizada — ligada à empresa certa, à pessoa certa, ao número certo.</p>
+    </div>
+    <div class="arrow">→</div>
+    <div class="step">
+      <span class="num">3</span>
+      <span class="ico">💬</span>
+      <h3>Você pergunta</h3>
+      <p>"Como tá a Acme? Qual o runway?" Ele responde com o que VOCÊ guardou — não chute.</p>
+    </div>
+  </div>
+
+  <!-- O CÉREBRO -->
+  <div class="brain">
+    <h2>🧠 O que tem dentro do seu cérebro</h2>
+    <p class="lead">Cada coisa fica no seu canto, pronta pra ser consultada por conversa.</p>
+    <div class="chips">
+      <div class="chip"><b>💬 Conversas</b><span>reuniões, ligações, o que foi dito</span></div>
+      <div class="chip"><b>👥 Pessoas</b><span>founders, contatos, quem é quem</span></div>
+      <div class="chip"><b>📊 Números</b><span>MRR, clientes, runway de cada deal</span></div>
+      <div class="chip"><b>💡 Tese</b><span>seus critérios, o que você procura</span></div>
+      <div class="chip"><b>📝 Decisões</b><span>por que entrou (ou passou) num deal</span></div>
+    </div>
+  </div>
+
+  <!-- AGENTES POR EMPRESA -->
+  <div class="section-label">Um especialista para cada empresa</div>
+  <p class="sub" style="margin-bottom:14px">Você fala com o cérebro geral, e ele aciona o <b>especialista de cada empresa</b> — que conhece aquele deal a fundo. Como ter um analista dedicado por investida.</p>
+  <div class="deals">
+    <div class="deal"><span class="tag">● deal ativo</span><h4>Acme Corp</h4><p>Sabe os números, o founder João, as últimas conversas.</p></div>
+    <div class="deal"><span class="tag">● próximo deal</span><h4>+ nova empresa</h4><p>Cria em segundos. O especialista nasce junto.</p></div>
+    <div class="deal"><span class="tag">● próximo deal</span><h4>+ nova empresa</h4><p>O portfólio cresce, o cérebro cresce com ele.</p></div>
+  </div>
+
+  <!-- DONO / GARANTIA -->
+  <div class="section-label">É seu — de verdade</div>
+  <div class="own">
+    <div class="card">
+      <span class="ico">🔒</span>
+      <h4>Roda na máquina do Rapha</h4>
+      <p>Nada em servidor de terceiros. <b>Seus dados não viram produto de ninguém.</b></p>
+    </div>
+    <div class="card">
+      <span class="ico">📦</span>
+      <h4>Tudo fica guardado junto</h4>
+      <p>Conversas, números e notas num só lugar. <b>Se um dia a parceria mudar, o conhecimento não se perde.</b></p>
+    </div>
+  </div>
+
+  <div class="foot">VC Lab · construído sob medida para a dupla · roda 100% local</div>
+</div>
+</body>
+</html>
